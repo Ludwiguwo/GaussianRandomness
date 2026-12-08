@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  background: #111;
+  color: #ddd;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 100vh;
+}
+canvas {
+  border: 1px solid #333;
+}
+.controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.controls span {
+  min-width: 90px;
+  display: inline-block;
+}
